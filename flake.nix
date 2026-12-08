@@ -1,5 +1,5 @@
 {
-  description = "Go client for Google Groups settings through the web app's API";
+  description = "Manage Google Groups settings through the web app's API";
 
   outputs =
     { self, ... }@args:

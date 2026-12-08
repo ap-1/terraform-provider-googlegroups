@@ -10,7 +10,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/ap-1/googlegroups/batchexecute"
+	"github.com/ap-1/terraform-provider-googlegroups/googlegroups/batchexecute"
 )
 
 const (
